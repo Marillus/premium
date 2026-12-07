@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiderDent — Beyond the Smile</title>
+<style>
+:root{--black:#050607;--ink:#111820;--white:#f4f3f0;--muted:#a9afb3;--coral:#fa7268}
+*{box-sizing:border-box}
+body{margin:0;background:#e8e9eb;color:var(--white);font-family:Arial,Helvetica,sans-serif}
+.preview{max-width:980px;margin:0 auto;padding:30px 18px 55px}
+.note{max-width:620px;margin:0 auto 24px;text-align:center;color:#5f6971;font-size:13px;line-height:1.55}
+.note b{color:#172d41}
+.mail{width:100%;max-width:600px;margin:0 auto;background:var(--black);overflow:hidden;box-shadow:0 20px 70px rgba(0,0,0,.22)}
+.topline{height:5px;background:var(--coral)}
+.head{padding:27px 38px 21px;display:flex;align-items:center;justify-content:space-between}
+.brandlock{display:flex;align-items:center;gap:11px}.brandlock img{width:34px;height:34px;object-fit:contain}.logo{font-size:20px;letter-spacing:5px;font-weight:700;color:#fff}
+.logo small{display:block;font-size:7px;letter-spacing:3.3px;font-weight:400;color:#9da4aa;margin-top:5px}
+.edition{font-size:8px;letter-spacing:2px;color:#a6adb2;text-transform:uppercase}
+.hero{position:relative;background:#050607;min-height:530px;overflow:hidden}
+.hero img{width:100%;height:420px;display:block;object-fit:cover;object-position:center 55%;opacity:.94}
+.hero:after{content:"";position:absolute;inset:190px 0 0;background:linear-gradient(180deg,rgba(5,6,7,0) 0%,#050607 78%)}
+.hero-copy{position:relative;z-index:2;margin-top:-95px;padding:0 40px 42px}
+.overline{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--coral);font-weight:700;margin-bottom:17px}
+h1{font-size:57px;line-height:.91;letter-spacing:-3px;font-weight:700;margin:0 0 22px;max-width:460px}
+h1 span{color:var(--coral)}
+.intro{font-size:15px;line-height:1.65;color:#c4c8ca;max-width:440px;margin:0}
+.scrollcue{display:flex;align-items:center;gap:12px;margin-top:30px;color:#8e969c;font-size:8px;letter-spacing:2px;text-transform:uppercase}
+.scrollcue i{height:1px;width:43px;background:var(--coral);display:inline-block}
+.story{position:relative;background:#050607;padding:0 38px}
+.chapter{position:relative;padding:38px 0 54px}
+.chapter .num{font-size:9px;letter-spacing:2px;color:var(--coral);font-weight:700;margin-bottom:12px}
+.chapter h2{font-size:31px;line-height:1.05;letter-spacing:-1.1px;font-weight:500;margin:0 0 13px;color:#f6f5f2}
+.chapter p{font-size:13px;line-height:1.75;color:#aeb5b9;margin:0;max-width:460px}
+.photo{position:relative;margin:0 -38px;overflow:hidden;background:#050607}
+.photo img{display:block;width:100%;height:auto;max-height:350px;object-fit:cover}
+.photo.fade-top:before,.photo.fade-bottom:after{content:"";position:absolute;left:0;right:0;height:100px;z-index:1;pointer-events:none}
+.photo.fade-top:before{top:0;background:linear-gradient(180deg,#050607,transparent)}
+.photo.fade-bottom:after{bottom:0;background:linear-gradient(0deg,#050607,transparent)}
+.photo-caption{position:absolute;z-index:2;left:38px;bottom:25px;font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;padding:34px 0}
+.split .micro{font-size:9px;color:var(--coral);letter-spacing:2px;text-transform:uppercase;font-weight:700;margin-bottom:11px}
+.split h3{font-size:25px;line-height:1.05;letter-spacing:-.7px;font-weight:500;margin:0 0 12px}
+.split p{font-size:12px;line-height:1.65;color:#aeb5b9;margin:0}
+.split img{width:100%;height:205px;object-fit:cover;display:block;filter:saturate(.82)}
+.service{padding:38px 0 45px;border-top:1px solid #25292c}
+.service h2{font-size:32px;line-height:1.02;letter-spacing:-1px;margin:0 0 14px;font-weight:500}
+.service h2 em{font-style:normal;color:var(--coral)}
+.service p{font-size:13px;line-height:1.75;color:#b1b8bc;max-width:450px;margin:0}
+.service .label{font-size:8px;letter-spacing:2.5px;color:var(--coral);margin-bottom:13px;font-weight:700}
+.widephoto{margin:0 -38px;position:relative}
+.widephoto img{display:block;width:100%;height:280px;object-fit:cover;filter:saturate(.82)}
+.widephoto:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050607 0%,transparent 65%,#050607 100%)}
+.widephoto .caption{position:absolute;z-index:2;bottom:22px;left:38px;font-size:8px;letter-spacing:2px;color:#fff;text-transform:uppercase}
+.proof{padding:32px 0 40px;text-align:center}
+.proof .big{font-size:37px;letter-spacing:-1px;color:#fff;font-weight:500}
+.proof .big span{color:var(--coral)}
+.proof p{font-size:11px;line-height:1.7;color:#9ea7ac;max-width:390px;margin:12px auto 0}
+.cta{padding:42px 38px 48px;background:linear-gradient(145deg,#16191c,#08090a);text-align:center;border-top:1px solid #282d30}
+.cta .overline{margin-bottom:14px}
+.cta h2{font-size:35px;line-height:1.02;letter-spacing:-1.2px;font-weight:500;margin:0 auto 15px;max-width:430px}
+.cta p{font-size:13px;line-height:1.65;color:#b6bdc1;max-width:390px;margin:0 auto 23px}
+.button{display:inline-block;padding:16px 25px;background:var(--coral);color:#090b0d;text-decoration:none;font-size:9px;letter-spacing:1.5px;font-weight:700}
+.footer{padding:25px 32px 29px;text-align:center;background:#050607}
+.footer .word{font-size:14px;letter-spacing:4px;color:#f2f1ed;font-weight:700}
+.footer p{font-size:9px;line-height:1.7;color:#70797f;margin:10px 0 0}
+.footer a{color:#aab1b5}
+@media(max-width:620px){
+ .preview{padding:12px 0 30px}.note{padding:0 14px}
+ .head{padding:22px 24px 18px}.hero img{height:355px}
+ .hero-copy{padding:0 25px 34px;margin-top:-90px}
+ h1{font-size:47px;letter-spacing:-2.3px}
+ .story{padding:0 25px}.photo{margin:0 -25px}
+ .chapter{padding:31px 0 40px}.chapter h2{font-size:28px}
+ .split{gap:13px}.split h3{font-size:22px}.split img{height:170px}
+ .widephoto{margin:0 -25px}.widephoto .caption{left:25px}
+ .cta{padding:36px 25px 42px}.cta h2{font-size:31px}
+}
+</style>
+</head>
+<body>
+<div class="preview">
+<p class="note"><b>KREATIVNI KONCEPT 03 · BEYOND THE SMILE</b><br>Crni editorial format s fotografijama koje se vizualno stapaju s pozadinom. Prikaz je konceptualni mockup newslettera širine 600 px.</p>
+<main class="mail">
+<div class="topline"></div>
+<header class="head">
+  <div class="brandlock"><img src="https://liderdent.clinic/wp-content/uploads/2022/03/LiderDent-logomark-bijeli.png" alt="LiderDent logomark"><div class="logo">LIDERDENT<small>DENTAL CLINIC · ZAGREB</small></div></div>
+  <div class="edition">A different point of view<br>Vol. 01 / 2026</div>
+</header>
+
+<section class="hero">
+  <img src="https://liderdent.clinic/wp-content/uploads/2025/09/invisalign-1.webp" alt="Prozirni Invisalign aligneri na crnoj podlozi">
+  <div class="hero-copy">
+    <div class="overline">Precision. Confidence. You.</div>
+    <h1>BEYOND<br>THE <span>SMILE.</span></h1>
+    <p class="intro">Vi vidite osmijeh. Mi vidimo sve ono što stoji iza njega — znanje, preciznost, tehnologiju i pažnju prema detaljima.</p>
+    <div class="scrollcue"><i></i> Nastavite otkrivati</div>
+  </div>
+</section>
+
+<div class="story">
+  <section class="chapter">
+    <div class="num">01 / ORTODONCIJA</div>
+    <h2>Diskretna promjena.<br>Velika razlika.</h2>
+    <p>Prozirni aligneri Invisalign izrađuju se individualno, prema vašim zubima. Niz precizno planiranih pomaka vodi prema osmijehu koji je u skladu s vašim licem i funkcijom zagriza.</p>
+  </section>
+  <div class="photo fade-top fade-bottom">
+    <img src="https://liderdent.clinic/wp-content/uploads/2025/09/invisalign-4.webp" alt="Detalj prozirnog Invisalign alignera">
+    <div class="photo-caption">Invisalign · detalj materijala</div>
+  </div>
+
+  <section class="split">
+    <div>
+      <div class="micro">02 / Digitalna preciznost</div>
+      <h3>Prvo vidimo plan. Zatim svaki korak.</h3>
+      <p>Digitalno skeniranje i 3D analiza pomažu ortodontu u planiranju terapije i praćenju pomaka zuba.</p>
+    </div>
+    <img src="https://liderdent.clinic/wp-content/uploads/2025/09/3d-dijagnostika-1.webp" alt="Intraoralno skeniranje u ordinaciji">
+  </section>
+
+  <div class="widephoto">
+    <img src="https://liderdent.clinic/wp-content/uploads/2025/09/invisalign-3.webp" alt="Doktorica i pacijentica razgovaraju uz prikaz digitalnog plana terapije">
+    <div class="caption">Expertise meets technology</div>
+  </div>
+
+  <section class="service">
+    <div class="label">03 / ORALNA KIRURGIJA & IMPLANTOLOGIJA</div>
+    <h2>Preciznost koja<br>vraća <em>sigurnost.</em></h2>
+    <p>Od detaljne dijagnostike do individualnog plana terapije, svaki korak počinje razumijevanjem potreba pacijenta. U LiderDentu povezujemo stručna znanja ortodoncije, oralne kirurgije i implantologije.</p>
+  </section>
+
+  <div class="photo fade-top fade-bottom">
+    <img src="https://liderdent.clinic/wp-content/uploads/2025/08/liderdent-naslovna-5.webp" alt="Tim Poliklinike LiderDent tijekom pregleda pacijentice">
+    <div class="photo-caption">Tools. Knowledge. Detail.</div>
+  </div>
+
+  <section class="proof">
+    <div class="big">Not just a smile.<br><span>A whole approach.</span></div>
+    <p>Stručan tim, digitalna dijagnostika i individualno planiranje terapije. Tehnologija je alat — iskustvo stručnjaka daje joj smisao.</p>
+  </section>
+</div>
+
+<section class="cta">
+  <div class="overline">Your next step</div>
+  <h2>Vrijeme je da se ponovno posvetite svom osmijehu.</h2>
+  <p>Za preventivni pregled, drugo mišljenje ili upoznavanje s mogućnostima terapije — naš tim rado će vas saslušati.</p>
+  <a class="button" href="https://liderdent.clinic/kontakt/">DOGOVORITE KONZULTACIJE&nbsp; ↗</a>
+</section>
+<footer class="footer">
+  <div class="word">LIDERDENT</div>
+  <p>Poliklinika LiderDent · Zagreb<br><a href="https://liderdent.clinic/">liderdent.clinic</a> · <a href="https://liderdent.clinic/kontakt/">Kontakt</a></p>
+  <p>Primili ste ovu poruku jer ste se prijavili na komunikaciju LiderDenta.<br>Odjava iz newslettera</p>
+</footer>
+</main>
+</div>
+</body>
+</html>
